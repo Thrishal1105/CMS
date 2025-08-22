@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Marks List</title>
+</head>
+<body>
+    <h1>Marks List</h1>
+    <ul>
+        {% for mark in object_list %}
+            <li><a href="{% url 'marks-detail' mark.pk %}">{{ mark.user.username }} - {{ mark.subject }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

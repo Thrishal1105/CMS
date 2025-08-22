@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Detail</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+   
+</head>
+<body>
+    <h1>User Detail: {{ object.username }}</h1>
+    <p>Role: {{ object.role }}</p>
+    <a href="{% url 'user-list' %}">Back to User List</a>
+</body>
+</html>

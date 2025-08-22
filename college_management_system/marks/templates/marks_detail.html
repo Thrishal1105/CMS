@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Marks Detail</title>
+</head>
+<body>
+    <h1>Marks Detail</h1>
+    <p>User: {{ object.user.username }}</p>
+    <p>Subject: {{ object.subject }}</p>
+    <p>Score: {{ object.score }}</p>
+    <a href="{% url 'marks-list' %}">Back to Marks List</a>
+</body>
+</html>

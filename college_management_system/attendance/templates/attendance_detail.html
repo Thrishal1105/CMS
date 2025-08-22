@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance Detail</title>
+</head>
+<body>
+    <h1>Attendance Detail</h1>
+    <p>User: {{ object.user.username }}</p>
+    <p>Date: {{ object.date }}</p>
+    <p>Status: {{ object.status }}</p>
+    <a href="{% url 'attendance-list' %}">Back to Attendance List</a>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User List</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    
+</head>
+<body>
+    <h1>User List</h1>
+    <ul>
+        {% for user in object_list %}
+            <li><a href="{% url 'user-detail' user.pk %}">{{ user.username }}</a></li>
+        {% endfor %}
+    </ul>
+</body>
+</html>

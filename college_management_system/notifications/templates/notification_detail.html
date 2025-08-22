@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Notification Detail</title>
+</head>
+<body>
+    <h1>Notification Detail</h1>
+    <p>Message: {{ object.message }}</p>
+    <p>Created At: {{ object.created_at }}</p>
+    <a href="{% url 'notification-list' %}">Back to Notification List</a>
+</body>
+</html>
